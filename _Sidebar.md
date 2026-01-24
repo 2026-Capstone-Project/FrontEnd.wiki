@@ -1,4 +1,4 @@
-<h1>📝 회고 </h1>
+<h1>🔁 Retrospective </h1>
     <details>
         <summary>
             ❄️ 1월
@@ -15,7 +15,7 @@
             <li><a href="">제목</a></li>
         </ul>
     </details>
-<h1>💥 트러블 슈팅</h1>
+<h1>🛠 Tech Notes</h1>
     <details>
         <summary>
             🐰 김연진
