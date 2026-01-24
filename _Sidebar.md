@@ -1,7 +1,7 @@
 <h1>📝 회고 </h1>
     <details>
         <summary>
-            1월
+            ❄️ 1월
         </summary>
         <ul>
             <li><a href="">1월 4주 - 김연진</a></li>
@@ -9,7 +9,7 @@
     </details>
     <details>
         <summary>
-            2월
+            ❄️ 2월
         </summary>
         <ul>
             <li><a href="">제목</a></li>
